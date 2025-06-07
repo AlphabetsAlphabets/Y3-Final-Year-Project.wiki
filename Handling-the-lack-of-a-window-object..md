@@ -10,3 +10,4 @@ The cool thing is you can also use [dynamic imports](https://joyofcode.xyz/svelt
 Refs
 - https://stephencook.dev/blog/using-window-in-react-ssr/
 - https://joyofcode.xyz/sveltekit-window-is-not-defined
+- https://www.okupter.com/blog/sveltekit-window-is-not-defined
